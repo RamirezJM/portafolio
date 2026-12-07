@@ -15,7 +15,7 @@ async function projectLoad(container, dataProjects) {
                          
                           <div class="project-badges"></div>
                           <div class="project-links">
-                            <a href="${project.url}" target="_blank" rel="noopener noreferrer">Detalles</a>
+                            <a href="${project.url}" target="_blank" rel="noopener noreferrer">Sitio web</a>
                             
                           </div> 
                           
