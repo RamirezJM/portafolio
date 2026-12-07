@@ -18,7 +18,7 @@
         "alt": "javascript badge"
       }
     ],
-    "url": "/proyectos/peluqueria-canina-mundoanimal.html"
+    "url": "https://mundo-animal.cl"
   },
   {
     "id": "lazaro-igor",
@@ -51,7 +51,7 @@
         "alt": "postgreSQL badge"
       }
     ],
-    "url": "/proyectos/artesano-lazaroigor.html"
+    "url": "https://lazaroigortortel.cl"
   },
   {
     "id": "madereros-tortel",
@@ -84,7 +84,7 @@
         "alt": "vite badge"
       }
     ],
-    "url": "/proyectos/colectivo-madereros.html"
+    "url": "https://colectivomadererostortel.cl"
   },
   {
     "id": "travesia-local",
@@ -117,7 +117,7 @@
         "alt": "purgecss badge"
       }
     ],
-    "url": "/proyectos/travesia-local.html"
+    "url": "https://travesialocal.cl"
   },
   {
     "id": "rutas-tortel",
@@ -150,6 +150,6 @@
         "alt": "vite badge"
       }
     ],
-    "url": "/proyectos/rutas-tortel.html"
+    "url": "https://rutasdetortel.cl"
   }
 ]
