@@ -774,19 +774,14 @@ footer {
     gap: 2em;
   }
 
-  .project {
-    flex-direction: row;
-    border: none;
-    margin-block: 3rem;
-  }
 
 
 
 
-  .project-info {
+  /*   .project-info {
     margin-bottom: -100px;
     margin-left: -100px;
-  }
+  } */
 
 
   form {
@@ -830,6 +825,16 @@ footer {
   .project-info {
     order: -1;
   } */
+
+  .project {
+    flex-direction: row;
+    border: none;
+    margin-block: 3rem;
+  }
+
+  .project-image {
+    width: 50%;
+  }
 
   p {
     font-size: 1.1rem;
