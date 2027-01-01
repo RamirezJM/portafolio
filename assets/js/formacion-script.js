@@ -32,7 +32,7 @@ async function dataLoad(tabId, jsonData) {
       let content
       if (item.estudiando) {
         content = `
-                    <a href="${item.link}" target="_blank" rel="noopener noreferrer" class="current"><h3>${item.titulo}</a></h3>
+                    <a href="${item.link}" target="_blank" rel="noopener noreferrer" class="current"><h3>${item.titulo}</h3></a>
                     <p>${item.institucion}</p>
                     <p>(estudiando)</p>
                 `

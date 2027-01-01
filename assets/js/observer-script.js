@@ -7,7 +7,7 @@ const observer = new IntersectionObserver(
 
     entries.forEach(entry => {
       const id = entry.target.getAttribute('id')
-      console.log('Sección detectada:', id);
+      /*  console.log('Sección detectada:', id); */
       if (!id) return;
       const link = document.querySelector(`.nav-link[href="#${id}"]`)
       if (entry.isIntersecting) {
